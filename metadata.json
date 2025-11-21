@@ -1,0 +1,8 @@
+{
+  "name": "J.A.R.V.I.S. AI Hub",
+  "description": "A comprehensive AI assistant featuring conversational voice (Live API), intelligent chat, and image manipulation capabilities powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
